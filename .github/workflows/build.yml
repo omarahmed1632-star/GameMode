@@ -35,7 +35,7 @@ jobs:
 
       - name: Render preview frames
         continue-on-error: true
-        run: ./gradlew testDebugUnitTest --no-daemon --stacktrace || echo "preview render failed"
+        run: ./gradlew testDebugUnitTest --no-daemon --stacktrace
 
       - name: Show preview files
         continue-on-error: true
